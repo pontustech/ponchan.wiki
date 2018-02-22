@@ -10,5 +10,5 @@ Git Workflow
 --
 Branches should be named appropriately based on the issue and its corresponding context.
 
-feature/_{issue_number}_/name-of-task
-bug/_{issue_number}_/name-of-task
+* `feature/{issue_number}/name-of-task`
+* `bug/{issue_number}/name-of-task`
